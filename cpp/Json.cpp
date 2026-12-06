@@ -1,7 +1,4 @@
 //Json.cpp
-//Created by Imqutive 2025
-//License : https://github.com/torisimao/Imqutive-Codes/blob/main/LICENSE
-
 
 #include "Json.h"
 
