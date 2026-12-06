@@ -1,6 +1,4 @@
 //Functions.h
-//Created by Imqutive 2025
-//License : https://github.com/torisimao/Imqutive-Codes/blob/main/LICENSE
 
 #pragma once
 
