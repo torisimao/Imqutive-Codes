@@ -18,7 +18,7 @@ document.body.appendChild(CUI_outputer);
 document.documentElement.style.colorScheme = 'light dark';
 document.documentElement.style.setProperty('--foreground-color', 'light-dark(black, white)');
 document.documentElement.style.setProperty('--background-color', 'light-dark(white, black)');
-document.documentElement.style.setProperty('--font-size', '16px');
+document.documentElement.style.setProperty('--font-size', '18px');
 
 ////Style Setting (Change in your code)
 document.body.style.overflowX = 'hidden';document.body.style.overflowY = 'hidden';document.body.style.margin = '0';document.body.style.padding = '0';document.body.style.backgroundColor = 'var(--background-color)';document.body.style.color = 'var(--foreground-color)';document.body.style.fontSize = 'var(--font-size)';
